@@ -1,3 +1,11 @@
-.venv/
+# 忽略環境變數檔 (保護機密)
 .env
+
+# 忽略本地資料庫與暫存檔 (避免檔案過大)
 chroma_db/
+temp/
+collection_mapping.json
+
+# 忽略 Python 暫存檔
+__pycache__/
+*.pyc
